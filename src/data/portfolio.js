@@ -58,7 +58,7 @@ export const personal = {
   bioHighlight: "Simple solutions. Real-world impact.", // shown below the bio in the gradient color ("" to hide)
   photo: "profile.png", // file in /public. Empty ("") = initials avatar
   photoCutout: true, // true for a transparent-background photo (pops out of the circle); false for a normal photo
-  resume: "resume.pdf", // file in /public
+  resume: "Nabil_khan_resume.pdf", // file in /public
   email: "nabil.khan.personal.2003@gmail.com",
   phone: "+91 83105 97336", // leave empty ("") to hide it
   location: "Bengaluru, Karnataka, India",
@@ -314,7 +314,6 @@ export const education = [
     institute: "New Horizon College of Engineering",
     location: "Bengaluru, Karnataka",
     duration: "2021 – 2025",
-    score: "CGPA: 7.44 / 10",
   },
 ];
 

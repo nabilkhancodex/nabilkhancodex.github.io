@@ -18,7 +18,7 @@ achievements, education and contact details. Search for `TODO` to find what to r
 
 - **Photo:** put it in `public/` (e.g. `public/profile.jpg`) and set `photo: "profile.jpg"`.
   With no photo, the hero shows your initials.
-- **Resume:** put your PDF at `public/resume.pdf`.
+- **Resume:** put your PDF at `public/Nabil_khan_resume.pdf` (the filename is set by `resume` in `src/data/portfolio.js`).
 - **Project screenshots:** put them in `public/projects/` and set `image: "projects/your-image.png"`.
 - **Phone:** leave `phone: ""` to hide it.
 
