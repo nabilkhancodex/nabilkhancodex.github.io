@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { FaBriefcase } from "react-icons/fa";
 import { experience } from "../data/portfolio";
+import { asset } from "../utils";
 import SectionHeading from "./SectionHeading";
 
 // Tag colours cycle through this list (full class names so Tailwind picks them up)
@@ -41,6 +42,18 @@ export default function Experience() {
                 <h3 className="text-2xl font-bold">{job.title}</h3>
                 <p className="text-accent-400 mt-2">{job.company}</p>
                 <p className="text-ink-500 mt-2">{job.duration}</p>
+
+                {job.product && (
+                  <div className="flex items-center gap-3 mt-4">
+                    <span className="text-xs uppercase tracking-wider text-ink-500">Product</span>
+                    <span className="inline-flex items-center gap-2 pl-2 pr-3.5 py-1.5 rounded-full border border-[#FD752D]/40 bg-[#FD752D]/10 text-[#FD752D] light:text-[#C2410C] font-semibold">
+                      {job.product.logo && (
+                        <img src={asset(job.product.logo)} alt="" className="w-5 h-5" />
+                      )}
+                      {job.product.name}
+                    </span>
+                  </div>
+                )}
 
                 {job.tags?.length > 0 && (
                   <div className="flex flex-wrap gap-2 mt-4">

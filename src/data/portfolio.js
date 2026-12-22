@@ -25,11 +25,7 @@ import {
   FaFileAlt,
   FaDatabase,
   FaFileExcel,
-  FaTable,
-  FaTerminal,
-  FaCode,
   FaPencilRuler,
-  FaPalette,
   FaVectorSquare,
   FaObjectGroup,
   FaMobileAlt,
@@ -43,8 +39,26 @@ import {
   FaChartLine,
   FaEye,
   FaTrain,
+  FaPlug,
+  FaLanguage,
+  FaMicrochip,
+  FaServer,
+  FaExchangeAlt,
+  FaSpider,
+  FaGlobe,
+  FaFileExport,
+  FaStream,
+  FaRandom,
+  FaBroom,
+  FaCheckCircle,
+  FaUsers,
+  FaLightbulb,
+  FaVial,
+  FaSyncAlt,
+  FaInfinity,
+  FaRoute,
 } from "react-icons/fa";
-import { SiFlask, SiOpencv, SiMysql, SiFigma, SiClaude, SiCursor } from "react-icons/si";
+import { SiFlask, SiMysql, SiFigma, SiClaude, SiCursor, SiSelenium, SiJson } from "react-icons/si";
 import { VscVscode } from "react-icons/vsc";
 
 /* ---------- Basic info (used in navbar, hero, contact, footer) ---------- */
@@ -69,12 +83,12 @@ export const personal = {
 /* ---------- Tech pills shown at the bottom of the hero ---------- */
 export const heroTech = [
   { icon: FaPython, name: "Python" },
-  { icon: FaMagic, name: "Generative AI" },
-  { icon: FaComments, name: "Prompt Engineering" },
   { icon: FaBrain, name: "LLMs" },
-  { icon: SiFlask, name: "Flask" },
-  { icon: SiOpencv, name: "OpenCV" },
-  { icon: SiMysql, name: "MySQL" },
+  { icon: FaMagic, name: "Generative AI" },
+  { icon: FaRobot, name: "AI Agents" },
+  { icon: FaComments, name: "Prompt Engineering" },
+  { icon: FaServer, name: "REST APIs" },
+  { icon: SiSelenium, name: "Selenium" },
   { icon: SiFigma, name: "Figma" },
   { icon: SiClaude, name: "Claude" },
   { icon: SiCursor, name: "Cursor" },
@@ -85,8 +99,8 @@ export const about = {
   icon: FaRobot,
   title: "Junior Forward Deployed Engineer",
   paragraphs: [
-    "I'm a technology professional with 1–2 years of experience designing structured workflows for AI-driven applications, including SmartLedger.ai, an AI-powered financial automation platform.",
-    "I turn business requirements into practical product workflows, and I love exploring emerging AI technologies to solve real-world problems.",
+    "I bring 2+ years of experience across AI workflow automation, data engineering and UI/UX design, backed by a BE in Artificial Intelligence and Machine Learning.",
+    "I've progressed through 3 roles at Progton Software on SmartLedger.ai, an AI-powered financial automation platform. Today I build and deploy AI-driven workflows, LLM integrations and agentic automation using Python, REST APIs, LLM APIs and prompt engineering.",
   ],
   // The 4 small cards on the right
   highlights: [
@@ -122,55 +136,71 @@ export const about = {
 /* ---------- Skills (each group becomes a card) ---------- */
 export const skills = [
   {
-    title: "AI & Generative AI",
+    title: "AI & LLMs",
     items: [
       { icon: FaMagic, name: "Generative AI" },
+      { icon: FaBrain, name: "Large Language Models (LLMs)" },
+      { icon: SiClaude, name: "Claude (Anthropic LLM)" },
+      { icon: FaPlug, name: "LLM API Integration" },
       { icon: FaComments, name: "Prompt Engineering" },
-      { icon: FaRobot, name: "AI-Assisted Development" },
-      { icon: FaBrain, name: "LLM Concepts" },
-      { icon: FaCogs, name: "AI Workflow Automation" },
-      { icon: FaEye, name: "Computer Vision" },
+      { icon: FaRobot, name: "AI Agents" },
+      { icon: FaCogs, name: "Agentic Workflows" },
+      { icon: FaLanguage, name: "Natural Language Processing (NLP)" },
+      { icon: FaMicrochip, name: "Machine Learning" },
     ],
   },
   {
-    title: "Programming & Development",
+    title: "Backend & Web",
     items: [
       { icon: FaPython, name: "Python" },
+      { icon: SiFlask, name: "Flask" },
+      { icon: FaServer, name: "REST APIs" },
+      { icon: FaExchangeAlt, name: "API Integration" },
+      { icon: SiJson, name: "JSON" },
+      { icon: FaDatabase, name: "SQL" },
       { icon: FaHtml5, name: "HTML" },
       { icon: FaCss3Alt, name: "CSS" },
-      { icon: FaDatabase, name: "SQL" },
-      { icon: SiFlask, name: "Flask" },
+    ],
+  },
+  {
+    title: "Data Engineering",
+    items: [
+      { icon: FaSpider, name: "Web Scraping" },
+      { icon: FaPython, name: "BeautifulSoup" },
+      { icon: FaGlobe, name: "Requests" },
+      { icon: SiSelenium, name: "Selenium WebDriver" },
+      { icon: FaFileExport, name: "Data Extraction" },
+      { icon: FaStream, name: "Data Pipelines" },
+      { icon: FaRandom, name: "ETL" },
+      { icon: FaBroom, name: "Data Cleaning" },
+      { icon: FaSyncAlt, name: "Data Transformation" },
+      { icon: FaCheckCircle, name: "Data Validation" },
+      { icon: SiMysql, name: "MySQL" },
+      { icon: FaFileExcel, name: "Microsoft Excel" },
+    ],
+  },
+  {
+    title: "Solution Engineering",
+    items: [
+      { icon: FaClipboardList, name: "Requirements Analysis" },
+      { icon: FaUsers, name: "Stakeholder Management" },
+      { icon: FaLightbulb, name: "Solution Design" },
+      { icon: FaSitemap, name: "Workflow Design" },
+      { icon: FaProjectDiagram, name: "Business Process Mapping" },
+      { icon: FaLayerGroup, name: "Process Automation" },
+      { icon: FaFileAlt, name: "Technical Documentation" },
+      { icon: FaVial, name: "Functional Testing" },
+      { icon: FaSyncAlt, name: "Agile/Scrum" },
+      { icon: FaInfinity, name: "SDLC" },
+    ],
+  },
+  {
+    title: "Developer Tools",
+    items: [
       { icon: FaGitAlt, name: "Git" },
       { icon: FaGithub, name: "GitHub" },
       { icon: VscVscode, name: "VS Code" },
-    ],
-  },
-  {
-    title: "Product & Workflow Engineering",
-    items: [
-      { icon: FaSitemap, name: "Workflow Design" },
-      { icon: FaLayerGroup, name: "Process Automation" },
-      { icon: FaClipboardList, name: "Requirement Analysis" },
-      { icon: FaProjectDiagram, name: "Business Process Mapping" },
-      { icon: FaFileAlt, name: "Technical Documentation" },
-    ],
-  },
-  {
-    title: "Database & Data",
-    items: [
-      { icon: SiMysql, name: "MySQL" },
-      { icon: FaDatabase, name: "SQL" },
-      { icon: FaFileExcel, name: "Microsoft Excel" },
-      { icon: FaTable, name: "Data Handling" },
-    ],
-  },
-  {
-    title: "AI Development Tools",
-    items: [
-      { icon: SiClaude, name: "Claude" },
       { icon: SiCursor, name: "Cursor" },
-      { icon: FaTerminal, name: "AI Coding Assistants" },
-      { icon: FaCode, name: "AI Dev Workflows" },
     ],
   },
   {
@@ -178,8 +208,8 @@ export const skills = [
     items: [
       { icon: SiFigma, name: "Figma" },
       { icon: FaPencilRuler, name: "Adobe XD" },
-      { icon: FaPalette, name: "Canva" },
       { icon: FaVectorSquare, name: "Wireframing" },
+      { icon: FaRoute, name: "User Flows" },
       { icon: FaObjectGroup, name: "Interactive Prototyping" },
       { icon: FaMobileAlt, name: "Responsive Design" },
     ],
@@ -187,41 +217,47 @@ export const skills = [
 ];
 
 /* ---------- Experience (timeline, newest first) ----------
-   Wrap words in **double stars** to show them in bold white. */
+   Wrap words in **double stars** to show them in bold white.
+   product (optional): the product you worked on, shown as a branded badge
+   with its logo (an image in /public). */
+const smartLedger = { name: "SmartLedger.ai", logo: "projects/smartledger-logo.svg" };
+
 export const experience = [
   {
     title: "Junior Forward Deployed Engineer",
     company: "Progton Software Private Limited, Bengaluru",
     duration: "Aug 2026 – Present",
-    tags: ["Generative AI", "Workflow Automation", "AI Coding Assistants", "SmartLedger.ai"],
+    product: smartLedger,
+    tags: ["LLM Integration", "Prompt Engineering", "Workflow Automation", "Claude", "Cursor"],
     points: [
-      "Gathered **business requirements** from stakeholders and translated them into **technical workflows and working features**, collaborating with product, engineering and design teams.",
-      "Developed **AI-driven product features** using **LLM integration and prompt engineering** to automate financial and business processes.",
-      "Used **AI coding assistants (Claude, Cursor)** to speed up implementation, refine workflows, and support team efficiency.",
-      "Wrote **product and technical documentation**, ran **workflow validation**, and supported continuous application improvements.",
+      "Coordinated with stakeholders to gather and analyze **business requirements**, translating them into **technical specifications, workflow designs and SmartLedger.ai features** across **3 teams** (product, engineering, design).",
+      "Built and deployed **AI-driven product features** through **LLM integration and prompt engineering**, automating financial and business processes on the platform.",
+      "Accelerated implementation using **Claude** (Anthropic's large language model) and **Cursor** (code editor/IDE), iterating on workflow logic and improving team delivery speed.",
+      "Authored **product and technical documentation**, ran **end-to-end workflow validation** (functional testing) and contributed to continuous application improvements.",
     ],
   },
   {
     title: "UI/UX Designer",
     company: "Progton Software Private Limited, Bengaluru",
     duration: "Dec 2025 – Jul 2026",
-    tags: ["Figma", "Wireframing", "User Flows", "Mobile UI"],
+    product: smartLedger,
+    tags: ["Figma", "Wireframing", "User Flows", "Design System", "Web & Mobile"],
     points: [
-      "Developed **web and mobile app interfaces** for **SmartLedger.ai** in Figma, including **wireframes, user flows and high-fidelity UI designs**.",
-      "Collaborated with developers to implement designs accurately across **web and mobile** platforms.",
-      "Maintained visual consistency across digital assets with company **branding, typography and colour systems**.",
+      "Designed **SmartLedger.ai** interfaces for **2 platforms (web and mobile)** in Figma: **wireframes, user flows and high-fidelity UI**.",
+      "Partnered with developers during **design hand-off** for accurate implementation on web and mobile.",
+      "Maintained a consistent **design system** (brand guidelines, typography and color palettes) across digital assets.",
     ],
   },
   {
     title: "Data Extraction Engineer",
     company: "Progton Software Private Limited, Bengaluru",
     duration: "Nov 2024 – Dec 2025",
-    tags: ["Python", "BeautifulSoup", "Requests", "Selenium", "Flask"],
+    tags: ["Python", "BeautifulSoup", "Requests", "Selenium", "Flask", "ETL"],
     points: [
-      "Developed and deployed Python **web scraping tools** using **BeautifulSoup, Requests, Selenium and Flask** to extract structured data from dynamic websites.",
-      "Automated **Selenium browser interactions** to capture data from **JavaScript-rendered pages**, replacing manual data collection.",
-      "Cleaned, validated and transformed raw data into **analysis-ready datasets** for downstream product and analytics use.",
-      "Participated in **Agile sprint reviews** to align data deliverables with product requirements.",
+      "Built and deployed Python **web scraping tools** using **BeautifulSoup, Requests, Selenium and Flask** to extract structured data from dynamic websites.",
+      "Automated **Selenium WebDriver** flows to scrape **JavaScript-rendered pages**, replacing manual data collection.",
+      "Implemented **data cleaning, validation and transformation (ETL)** steps that converted raw scraped data into **analysis-ready datasets** for downstream product and analytics use.",
+      "Aligned data deliverables with product requirements through **Agile sprint reviews**.",
     ],
   },
 ];
@@ -241,12 +277,13 @@ export const projects = [
     icon: FaChartLine,
     logo: "projects/smartledger-logo.svg",
     description: [
-      "An AI-powered financial automation platform for accounting. I led the design and development of its structured workflows, translating business requirements into technical workflows and AI-driven features that automate financial and business processes.",
-      "I also designed its web application screens and mobile app interfaces, from wireframes and user flows to high-fidelity UI in Figma, and worked with developers to implement them accurately across web and mobile.",
+      "An AI-powered financial automation platform for accounting, where I've worked across 3 roles at Progton Software. As a Junior Forward Deployed Engineer, I build and deploy AI-driven features through LLM integration and prompt engineering, turning business requirements into technical workflows that automate financial and business processes.",
+      "Before that, as a UI/UX Designer, I designed its web and mobile interfaces in Figma, from wireframes and user flows to high-fidelity UI, and partnered with developers during hand-off to implement them accurately.",
     ],
     image: "",
     tech: [
-      { name: "Generative AI", icon: FaMagic },
+      { name: "LLM Integration", icon: FaPlug },
+      { name: "Prompt Engineering", icon: FaComments },
       { name: "Workflow Automation", icon: FaCogs },
       { name: "Figma", icon: SiFigma },
       { name: "Claude", icon: SiClaude },
@@ -294,16 +331,16 @@ export const achievements = [
     icon: FaMedal,
     title: "NCC 'B' & 'C' Certificates",
     description:
-      "Completed the NCC 'B' (2023) and 'C' (2024) Certificate Examinations under the National Cadet Corps, demonstrating discipline, leadership and physical endurance.",
+      "Cleared the NCC 'B' (2023) and 'C' (2024) Certificate Examinations under the National Cadet Corps, demonstrating discipline and leadership.",
   },
 ];
 
 /* ---------- Certifications (shown under Achievements) ---------- */
 export const certifications = [
-  { icon: FaNetworkWired, name: "Network Addressing and Basic Troubleshooting", issuer: "Cisco" },
+  { icon: FaLanguage, name: "Introduction to Natural Language Processing (NLP)", issuer: "Great Learning" },
+  { icon: SiFigma, name: "Introduction to Figma", issuer: "Simplilearn" },
   { icon: FaDatabase, name: "SQL Tutorials for Beginners", issuer: "CodeWithHarry" },
-  { icon: FaBrain, name: "Introduction to Natural Language Processing", issuer: "Great Learning" },
-  { icon: SiFigma, name: "Introduction to Figma Course", issuer: "Simplilearn" },
+  { icon: FaNetworkWired, name: "Network Addressing and Basic Troubleshooting", issuer: "Cisco" },
 ];
 
 /* ---------- Education (timeline) ---------- */
