@@ -29,8 +29,8 @@ export default function App() {
         <Contact />
       </main>
       <ScrollToTop />
-      {/* Color picker: only shows with `npm run dev`, never on the live site */}
-      {import.meta.env.DEV && <ThemeSwitcher />}
+      {/* Color theme picker for visitors (remembers their choice) */}
+      <ThemeSwitcher />
       <Footer />
     </MotionConfig>
   );

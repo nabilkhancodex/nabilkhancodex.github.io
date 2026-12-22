@@ -1,12 +1,23 @@
 <!doctype html>
-<!-- Color theme (defined in src/index.css):
-     aurora | emerald | ember | violet | neon | sunset | royal | cyber | paper (light) -->
+<!-- Default color theme for first-time visitors (defined in src/index.css):
+     aurora | emerald | ember | violet | neon | sunset | royal | cyber | paper (light)
+     Visitors can switch themes with the palette button; their choice is remembered. -->
 
 <html lang="en" data-theme="royal">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#070d1f" />
+    <script>
+      // Apply the visitor's saved theme before the page paints, so it doesn't flash the default.
+      // Key and theme list must match src/components/ThemeSwitcher.jsx.
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+        if (/^(aurora|emerald|ember|violet|neon|sunset|royal|cyber|paper)$/.test(savedTheme)) {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch (e) {}
+    </script>
     <meta
       name="description"
       content="Portfolio of Nabil Khan, Junior Forward Deployed Engineer in Bengaluru: AI workflow automation, LLM integrations, data engineering and UI/UX design."

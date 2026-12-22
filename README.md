@@ -27,11 +27,12 @@ achievements, education and contact details. Search for `TODO` to find what to r
 There are 9 color themes: `royal` (default), `aurora`, `emerald`, `ember`, `violet`, `neon`, `sunset`,
 `cyber` and `paper` (light).
 
-- **Preview them:** run `npm run dev` and click the palette button in the bottom-left corner.
-  That button only appears in dev mode, never on the published site.
-- **Keep one:** set `data-theme="..."` on the `<html>` tag in `index.html`, and update the
-  colors in `public/favicon.svg` to match.
-- **Tweak or add a theme:** edit the variables in `src/index.css`.
+- **Switch themes:** visitors (and you) can click the palette button in the bottom-left corner,
+  on the live site too. Each visitor's choice is remembered in their browser.
+- **Change the default:** first-time visitors see the theme set by `data-theme="..."` on the
+  `<html>` tag in `index.html`. Update the colors in `public/favicon.svg` to match.
+- **Tweak or add a theme:** edit the variables in `src/index.css`. To add one, also add it to
+  `THEMES` in `src/components/ThemeSwitcher.jsx` and to the theme list in the script in `index.html`.
 
 ## Deploy
 
